@@ -1,0 +1,7 @@
+{
+  "name": "AI Document Segmenter",
+  "description": "An AI-powered tool to automatically segment and categorize image-based documents from a local folder into categorized virtual folders. The app uses Gemini to analyze document content and renames files based on their category and a serial number.",
+  "requestFramePermissions": [
+    "fileSystemAccess"
+  ]
+}
